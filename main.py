@@ -39,7 +39,7 @@ def validate_entry(text: str) -> str:
                  "ambrox", "leather", "papyrus", "cedar"):
         if note not in lowered:
             raise ValueError(f"recipe is missing the {note} note")
-    for required in ("maceration", "curing", "patch test"):
+    for required in ("maceration", "curing", "patch test", "flammable"):
         if required not in lowered:
             raise ValueError(f"recipe is missing {required}")
     # The ingredient list is the second line; its grams (and only
